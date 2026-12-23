@@ -85,55 +85,31 @@
 
               <h2>Proxmox and Linux Homelab</h2>
 
-              <p>
-                A personal infrastructure environment where I administer
-                Linux systems and manage virtual machines with Proxmox VE.
-                Work includes Linux services, networking, NFS storage, and
-                secure remote access.
-              </p>
+              <p>I separated my lab from my media server. I can now rebuild lab environments without interrupting Plex. The two machines now have separate jobs.</p>
 
-              <p>
-                I also maintain Docker services with Portainer, reverse-proxy
-                and Cloudflare Tunnel access, and a WireGuard VPN. I use
-                Ansible for Linux system maintenance and updates, and
-                Prometheus and Grafana for infrastructure monitoring.
-              </p>
+              <p><strong>Crucible · Dell OptiPlex 7060 Micro</strong><br>Proxmox VE hosts Windows Server and Ubuntu lab VMs. A dedicated Ubuntu VM runs Docker and Portainer.</p>
+              <p><strong>Forge · Dell Precision 3630</strong><br>Ubuntu Server runs Plex directly with 12 TB of storage. I use rclone to compare the local library with its Backblaze B2 backup.</p>
+              <p>When a previous drive failed, I restored 2.3 TB from Amazon S3. That experience is why I check the files after a backup completes.</p>
 
-              <figure class="project-diagram">
-                <a
-                  href="images/Topology.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img
-                    src="images/Topology.jpg"
-                    width="1180"
-                    height="990"
-                    loading="lazy"
-                    alt="Proxmox homelab network topology diagram. The internet connects through a modem and managed switch to a Windows 11 administration workstation and a Dell Precision Proxmox VE host. Proxmox hosts seven Linux virtual machines for Cloudflare Tunnel ingress, monitoring, WireGuard VPN, NFS storage, Plex media, documentation, and Docker with Portainer. Select the image to open the full-resolution version."
-                  />
-                </a>
-                <figcaption>
-                  Homelab network topology: a Proxmox VE host runs seven Linux
-                  virtual machines for external access, monitoring, VPN, NFS
-                  storage, media, documentation, and container management.
-                  Administration uses SSH and Ansible from a workstation.
-                </figcaption>
-              </figure>
+              
 
               <ul class="project-technologies">
                 <li>Proxmox VE</li>
                 <li>Ubuntu Linux</li>
                 <li>Docker</li>
                 <li>Portainer</li>
-                <li>NFS</li>
-                <li>Reverse proxies</li>
-                <li>Cloudflare Tunnel</li>
-                <li>WireGuard</li>
-                <li>Ansible</li>
-                <li>Prometheus</li>
-                <li>Grafana</li>
+                <li>rclone</li><li>Backblaze B2</li><li>Amazon S3</li>
               </ul>
+            </div>
+          </article>
+
+          <article class="project-card project-card--text-only">
+            <div class="project-details">
+              <p class="project-type">Personal software project</p>
+              <h2>Command Atlas</h2>
+              <p>I built an offline search tool for people who know what they want to do but can’t remember the command. It searches over 8,800 commands and asks follow-up questions when a request is ambiguous.</p>
+              <p>I test both the desktop and command-line interfaces. One regression test checks that the tool asks which container engine to use when Docker and Podman are both plausible.</p>
+              <ul class="project-technologies"><li>Python</li><li>SQLite</li><li>Tkinter</li></ul>
             </div>
           </article>
 
